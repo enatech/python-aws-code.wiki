@@ -2,12 +2,14 @@ Welcome to the python-aws-code wiki!
 
 Git Commands
 1.)	Create a repository in Github via UI
+
 2.)	Use Mac terminal to go in the folder where the project files are and run following commands
 
 #Initialize a git repository
 $git init
 #Add the files (git add . for all files)
 $git add <filename>
+
 $git commit –m “comments”
 #Get the URL of the remote repository from Github and
 $git remote add origin <URL>
