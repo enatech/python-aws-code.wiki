@@ -1,0 +1,55 @@
+Welcome to the python-aws-code wiki!
+
+Git Commands
+1.)	Create a repository in Github via UI
+2.)	Use Mac terminal to go in the folder where the project files are and run following commands
+
+#Initialize a git repository
+$git init
+#Add the files (git add . for all files)
+$git add <filename>
+$git commit –m “comments”
+#Get the URL of the remote repository from Github and
+$git remote add origin <URL>
+$git push origin master (if error then fetch and merge)
+$git fetch origin
+$git merge origin <branchname>
+#	(also used git push origin master –-force)
+#	Create a branch release1.1
+$git checkout -b release1.0
+Switched to a new branch 'release1.0'
+$git push origin release1.0
+Total 0 (delta 0), reused 0 (delta 0)
+To https://github.com/enatech/python-aws-code.git
+ * [new branch]      release1.0 -> release1.0
+#Check which branch you are on
+$git branch
+  master
+* release1.0
+#Make changes to you files in your branch in local repository
+#Then push the changes 
+$git commit -a -m "Test"
+[release1.0 5dbb916] Test
+ 2 files changed, 1 insertion(+)
+ delete mode 100644 .s3.py.swp
+$git merge release1.0
+Already up-to-date.
+$git push origin release1.0
+Counting objects: 3, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 280 bytes | 0 bytes/s, done.
+Total 3 (delta 2), reused 0 (delta 0)
+To https://github.com/enatech/python-aws-code.git
+   436d700..5dbb916  release1.0 -> release1.0
+#Now merge the release1.0 to master
+$git checkout master
+Switched to branch 'master'
+$git merge release1.0
+Updating 436d700..5dbb916
+Fast-forward
+ .s3.py.swp | Bin 12288 -> 0 bytes
+ s3.py      |   1 +
+ 2 files changed, 1 insertion(+)
+ delete mode 100644 .s3.py.swp
+#All changes are now in sync with master branch
