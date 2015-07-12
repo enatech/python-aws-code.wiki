@@ -6,9 +6,9 @@ Git Commands
 
 - Use Mac terminal to go in the folder where the project files are and run following commands
 
-#Initialize a git repository
+**Initialize a git repository**
 $git init
-#Add the files (git add . for all files)
+**Add the files (git add . for all files)**
 $git add <filename>
 
 $git commit –m “comments”
