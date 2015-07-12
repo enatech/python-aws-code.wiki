@@ -109,3 +109,15 @@ $git commit -m "New ELB file" -a
 [release1.2 85c0c21] New ELB file
  1 file changed, 39 insertions(+)
  create mode 100644 elb.py
+*Now push the code to Github, but fetch to make sure nothing to merge
+$git fetch origin
+$git merge release1.2
+Already up-to-date.
+$ git push origin release1.2
+Counting objects: 6, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 1.11 KiB | 0 bytes/s, done.
+Total 6 (delta 3), reused 0 (delta 0)
+To https://github.com/enatech/python-aws-code.git
+ * [new branch]      release1.2 -> release1.2
