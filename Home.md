@@ -38,7 +38,7 @@ To https://github.com/enatech/python-aws-code.git
 
  * [new branch]      release1.0 -> release1.0
 
-**Check which branch you are on**
+*Check which branch you are on*
 
 $git branch
 
@@ -46,7 +46,7 @@ $git branch
 
 * release1.0
 
-**Make changes to you files in your branch in local repository then push the changes** 
+*Make changes to you files in your branch in local repository then push the changes*
 
 $git commit -a -m "Test"
 
@@ -76,7 +76,7 @@ To https://github.com/enatech/python-aws-code.git
 
    436d700..5dbb916  release1.0 -> release1.0
 
-**Now merge the release1.0 to master**
+*Now merge the release1.0 to master*
 
 $git checkout master
 
@@ -99,3 +99,8 @@ Fast-forward
 **All changes are now in sync with master branch**
 
 2.)	Make a new branch and add code via release 1.2
+
+$git checkout -b release 1.2
+
+Switched to a new branch 'release1.2'
+*Make changes to the files and then commit.
