@@ -1,5 +1,5 @@
 ## Welcome to the python-aws-code wiki!
-### Git Commands
+### Git Commands on how to create a new repository, branch out and work on a release then merge to main.
 
 1.)	Create a new project repository in Github via UI and then use git to add, change and commit code.
 
@@ -121,3 +121,13 @@ Writing objects: 100% (6/6), 1.11 KiB | 0 bytes/s, done.
 Total 6 (delta 3), reused 0 (delta 0)
 To https://github.com/enatech/python-aws-code.git
  * [new branch]      release1.2 -> release1.2
+*Merge to main*
+$git checkout master
+Switched to branch 'master'
+$ git merge release1.2
+Updating 5dbb916..1603330
+Fast-forward
+ ec2.py |  6 ++++--
+ elb.py | 39 +++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 43 insertions(+), 2 deletions(-)
+ create mode 100644 elb.py
