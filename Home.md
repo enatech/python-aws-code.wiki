@@ -104,3 +104,8 @@ $git checkout -b release 1.2
 
 Switched to a new branch 'release1.2'
 *Make changes to the files and then commit.
+*If adding a new file*
+$git commit -m "New ELB file" -a
+[release1.2 85c0c21] New ELB file
+ 1 file changed, 39 insertions(+)
+ create mode 100644 elb.py
