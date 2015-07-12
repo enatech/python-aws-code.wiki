@@ -1,18 +1,20 @@
-Welcome to the python-aws-code wiki!
-
-Git Commands
+## Welcome to the python-aws-code wiki!
+### Git Commands
 
 1.)	Create a new project repository in Github via UI and then use git to add, change and commit code.
 
 - Use Mac terminal to go in the folder where the project files are and run following commands
 
 **Initialize a git repository**
+
 $git init
+
 **Add the files (git add . for all files)**
+
 $git add <filename>
 
 $git commit –m “comments”
-#Get the URL of the remote repository from Github and
+**Get the URL of the remote repository from Github **
 $git remote add origin <URL>
 
 $git push origin master (if error then fetch and merge)
@@ -20,10 +22,9 @@ $git push origin master (if error then fetch and merge)
 $git fetch origin
 
 $git merge origin <branchname>
+*(also used git push origin master –-force)*
 
-#	(also used git push origin master –-force)
-
-#	Create a branch release1.1
+*Create a branch release1.1*
 
 $git checkout -b release1.0
 
@@ -37,7 +38,7 @@ To https://github.com/enatech/python-aws-code.git
 
  * [new branch]      release1.0 -> release1.0
 
-#Check which branch you are on
+**Check which branch you are on**
 
 $git branch
 
@@ -45,9 +46,7 @@ $git branch
 
 * release1.0
 
-#Make changes to you files in your branch in local repository
-
-#Then push the changes 
+**Make changes to you files in your branch in local repository then push the changes** 
 
 $git commit -a -m "Test"
 
@@ -77,7 +76,7 @@ To https://github.com/enatech/python-aws-code.git
 
    436d700..5dbb916  release1.0 -> release1.0
 
-#Now merge the release1.0 to master
+**Now merge the release1.0 to master**
 
 $git checkout master
 
@@ -97,6 +96,6 @@ Fast-forward
 
  delete mode 100644 .s3.py.swp
 
-#All changes are now in sync with master branch
+**All changes are now in sync with master branch**
 
 2.)	Make a new branch and add code via release 1.2
