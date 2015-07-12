@@ -2,9 +2,9 @@ Welcome to the python-aws-code wiki!
 
 Git Commands
 
-1.)	Create a repository in Github via UI
+1.)	Create a new project repository in Github via UI and then use git to add, change and commit code.
 
-2.)	Use Mac terminal to go in the folder where the project files are and run following commands
+- Use Mac terminal to go in the folder where the project files are and run following commands
 
 #Initialize a git repository
 $git init
@@ -98,3 +98,5 @@ Fast-forward
  delete mode 100644 .s3.py.swp
 
 #All changes are now in sync with master branch
+
+2.)	Make a new branch and add code via release 1.2
