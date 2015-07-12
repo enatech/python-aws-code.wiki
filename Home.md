@@ -95,6 +95,7 @@ Fast-forward
  2 files changed, 1 insertion(+)
 
  delete mode 100644 .s3.py.swp
+$git push origin master
 
 **All changes are now in sync with master branch**
 
@@ -154,3 +155,11 @@ Fast-forward
  elb.py | 39 +++++++++++++++++++++++++++++++++++++++
  2 files changed, 43 insertions(+), 2 deletions(-)
  create mode 100644 elb.py
+
+*Finally push to master
+$ git push origin master
+
+Total 0 (delta 0), reused 0 (delta 0)
+
+To https://github.com/enatech/python-aws-code.git
+   436d700..1603330  master -> master
